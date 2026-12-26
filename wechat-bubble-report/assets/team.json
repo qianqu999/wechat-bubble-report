@@ -1,0 +1,70 @@
+{
+  "source": {
+    "file": "team.csv",
+    "digest": "beb46f9c8c830cda62e1fb3c35590d67093dd9ca3ad2ea1f4fe6476cc803c79e",
+    "people": [
+      "我",
+      "梨"
+    ],
+    "thread": null,
+    "start": "2025-07-01",
+    "end": "2025-07-31",
+    "zone": "+08:00",
+    "order": "desc",
+    "excerpts": false
+  },
+  "labels": [
+    "我",
+    "梨"
+  ],
+  "avatars": [
+    null,
+    null
+  ],
+  "tone": "职场冷幽默，点到为止",
+  "theme": "graphite",
+  "cover": {
+    "kicker": "项目聊天回顾 · 虚构示例",
+    "mark": "最终版",
+    "title": "（暂定）",
+    "scene": "city"
+  },
+  "charts": false,
+  "stories": [
+    {
+      "ids": [
+        10,
+        9
+      ],
+      "title": "答复倒是很快",
+      "scene": "flight"
+    },
+    {
+      "ids": [
+        8,
+        7
+      ],
+      "title": "错字处理方案",
+      "scene": "ridge"
+    },
+    {
+      "ids": [
+        6,
+        5,
+        4
+      ],
+      "title": "一个逗号的分量",
+      "scene": "disc"
+    },
+    {
+      "ids": [
+        3,
+        2,
+        1
+      ],
+      "title": "最终版的有效期",
+      "scene": "city"
+    }
+  ],
+  "ending": null
+}

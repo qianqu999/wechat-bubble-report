@@ -1,0 +1,32 @@
+{
+  "source": {
+    "file": "fiction.csv",
+    "digest": "58350cefdc9fada9b2e794aba9ca7ebc2784735fd1f835aba63af406f24ce249",
+    "people": ["me","peer"],
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "order": "asc",
+    "zone": "+08:00",
+    "excerpts": false
+  },
+  "labels": ["我","饼干"],
+  "avatars": [null,null],
+  "tone": "朋友之间的冷幽默。最后一句就是包袱，别解释。",
+  "theme": "citrus",
+  "cover": {
+    "kicker": "微信年度聊天报告 · 虚构示例",
+    "mark": "2025",
+    "title": "我和饼干的早起俱乐部",
+    "scene": "ridge"
+  },
+  "charts": true,
+  "stories": [
+    {"ids":[1,2,3,4,5],"title":"新年计划，\n凌晨两点还在研究。","light":false,"scene":"city"},
+    {"ids":[8,9,10,11],"title":"日出，可以代看吗？","light":true,"scene":"ridge"},
+    {"ids":[16,17,18,19],"title":"关于醒了和起了，\n我们有不同的判定标准。","light":false,"scene":"disc"},
+    {"ids":[28,29,30,31,32],"title":"俱乐部成立了。","light":true,"scene":"flight"},
+    {"ids":[39,40],"title":"早餐窗口关闭。","light":false,"scene":"city"},
+    {"ids":[49,50,51,52,53],"title":"今年最后一天，\n我们终于赶上了。","light":true,"scene":"ridge"}
+  ],
+  "ending": null
+}

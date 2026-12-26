@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;width:540px}
+body{font:18px/1.55 "Noto Sans CJK SC","Noto Sans SC","Microsoft YaHei","PingFang SC","WenQuanYi Zen Hei",sans-serif}
+section{--bg:var(--ink);--fg:var(--paper);--accent:var(--sun);--sub:var(--mist);--minor:var(--cool);--rule:#ffffff36;
+  position:relative;isolation:isolate;overflow:hidden;width:540px;height:960px;padding:42px 38px 36px;
+  color:var(--fg);background:radial-gradient(ellipse at 15% 98%,var(--water),transparent 79%),var(--bg)}
+section.light{--bg:var(--paper);--fg:var(--ink);--accent:var(--spice);--sub:var(--quiet);--minor:var(--water);--rule:#35280631;
+  background:linear-gradient(155deg,#ffffff50,transparent 80%),var(--bg)}
+section:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.075;background-image:url("data:image/svg+xml,%3Csvg width='200' height='200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23t)' opacity='.9' d='M0 0H200V200H0z'/%3E%3C/svg%3E")}
+.copy{position:relative;display:flow-root}
+h1,h2,h3,p{margin:0;font-weight:400;overflow-wrap:anywhere}
+h1,h2,h3,.serif{font-family:"Noto Serif SC","Source Han Serif SC","Songti SC","STZhongsong","Noto Serif CJK SC",serif}
+h2{font-size:38px;font-weight:650;line-height:1.4;letter-spacing:.8px;margin:42px 0 22px;text-wrap:balance}
+h3{font-size:25px;font-weight:600;line-height:1.58}
+p{color:var(--sub);line-height:1.8}
+header{height:40px;display:flex;align-items:flex-start;justify-content:space-between;color:var(--sub);font-size:15px;letter-spacing:2.4px;white-space:nowrap;border-bottom:1px solid var(--rule)}
+strong{font-weight:500;color:var(--accent)}
+.n{font-family:"Baskerville Old Face","Times New Roman",Georgia,serif;line-height:1.03;font-variant-numeric:lining-nums}
+.art{position:absolute;inset:auto 0 0;z-index:-2;height:320px;overflow:hidden}
+.art svg{display:block;width:100%;height:100%}
+.cover .art{height:585px}
+.art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 60%;mask-image:linear-gradient(transparent,#000 35%)}
+.cover{padding:39px 36px}
+.cover header{border:0;color:var(--paper);font-size:14px;letter-spacing:3px}
+.cover .n{margin:52px 0 15px;font-size:150px;letter-spacing:-4px;color:var(--sun);text-align:center}
+.cover h1{letter-spacing:3px;font-size:32px;font-weight:540;text-align:center;line-height:1.55;text-wrap:balance;white-space:pre-line}
+.cover h1.long{font-size:28px}
+.cover .n.words{font:600 65px/1.45 "Noto Serif SC","Songti SC",serif;letter-spacing:3px;margin:78px auto 27px}
+.intro .total{margin:48px 0 11px;color:var(--accent);font-size:106px;letter-spacing:-2px}
+.intro .total small{font-size:23px;letter-spacing:2px}
+.spark{display:block;width:540px;margin:12px -38px}
+.row{display:flex;justify-content:space-between;align-items:center}
+.tag{display:flex;gap:12px;align-items:center;font-size:17px}
+.tag i{font-style:normal}
+.tag .face{width:42px;height:42px;border-radius:8px}
+.duo .n{display:block;font-size:42px;margin-top:15px;color:var(--minor)}
+.duo>div:first-child .n{color:var(--accent)}
+.duo>div:last-child{text-align:right}
+.rail{display:flex;gap:3px;height:9px;margin-top:18px}
+.rail div{border-radius:2px;background:var(--accent)}
+.rail div+div{background:var(--minor)}
+.note{border-top:1px solid var(--rule);padding-top:26px;margin-top:43px}
+.note p{margin-top:10px}
+.grid h2{margin:33px 0 12px}
+.heat{margin-top:25px;display:grid;grid-template-columns:repeat(3,1fr);gap:21px 19px}
+.heat label{display:flex;justify-content:space-between;align-items:center;color:var(--sub);font-size:13px;line-height:20px;letter-spacing:.6px;padding-bottom:7px}
+.heat b{color:var(--accent);font:16px Georgia}
+.month{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.month i{height:10px;border-radius:1.5px;background:var(--water)}
+.legend{font-size:14px;display:flex;justify-content:space-between;color:var(--sub);margin-top:23px}
+.legend i{display:inline-block;width:13px;height:10px;border-radius:2px;margin-right:5px;background:var(--water)}
+.grid .note{margin-top:27px;padding-top:21px}
+.clock{width:452px;height:418px;margin:28px 6px 8px}
+.center{text-align:center}
+.center p{margin-top:14px}
+.starts .group{margin-top:40px;border-top:1px solid var(--rule);padding-top:20px}
+.group p{margin:0 0 17px}
+.face{width:52px;height:52px;overflow:hidden;display:grid;place-items:center;flex:none;border-radius:9px;position:relative;box-shadow:0 2px 5px #0001;font-size:21px;font-weight:550}
+.face.a{background:var(--cool);color:var(--ink)}
+.face.b{background:var(--sun);color:var(--ink)}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.face svg{width:100%;height:100%}
+.story h2{white-space:pre-line;font-size:37px;margin:38px 0 25px}
+.dialogue{margin-top:22px}
+.stamp{text-align:center;font:16px/23px "Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif;color:var(--sub);margin:24px 0 12px}
+.msg{display:flex;align-items:flex-start;gap:19px;margin:0;--fill:#eeeef0}
+.msg+.msg{margin-top:20px}
+.msg.mine{flex-direction:row-reverse;--fill:#9df29f}
+.balloon{position:relative;max-width:364px;min-height:52px;border-radius:9px;background:var(--fill);box-shadow:0 2px 4px #0001;padding:10px 16px;color:#141418;font:400 22px/32px "Microsoft YaHei","PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif;
+  overflow-wrap:anywhere;line-break:strict;white-space:pre-wrap}
+.balloon:before{position:absolute;content:"";top:19px;left:-5px;transform:rotate(45deg);width:13px;height:13px;border-radius:3px;background:var(--fill)}
+.mine .balloon:before{left:auto;right:-5px}
+.compact h2{font-size:32px;margin:24px 0 15px}
+.compact .stamp{margin:14px 0 9px}
+.compact .msg+.msg{margin-top:13px}
+.compact .balloon{font-size:21px;line-height:31px}
+.tight .balloon{font-size:20px;line-height:29px;padding:8px 14px;min-height:47px}
+.tight .face{width:47px;height:47px}
+.tight .stamp{margin:11px 0 6px}
+.tight .msg+.msg{margin-top:10px}
+.end h2{white-space:pre-wrap;font-size:39px;padding:15px 0 21px}
+.end p{white-space:pre-wrap;font-size:23px;line-height:1.85;color:var(--fg)}
+.end .final{border-top:1px solid var(--rule);padding-top:36px;margin-top:39px;white-space:pre-wrap;font:400 38px/1.54 STKaiti,KaiTi,"Noto Serif SC","Songti SC",serif;color:var(--accent)}

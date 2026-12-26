@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信气泡年报"
+  short_description: "支持 Mac 和 Windows 自动配置、指定微信单聊翻页导出与离线气泡海报"
+  default_prompt: "用 $wechat-bubble-report 在本机自动配置环境，按我的授权从指定微信单聊翻页读取并核对聊天，或使用现有记录，最后只给我纯海报 HTML。"
