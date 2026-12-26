@@ -4,7 +4,7 @@
 
 把两个人的微信聊天做成年报。只需分享一个 HTML 文件，对方就能在手机上离线翻看。
 
-**[下载双平台 Skill](./wechat-bubble-report.zip?raw=true)**　·　[看内置样例（共 16 页）](./gallery.jpg)　·　[Windows](./wechat-bubble-report/references/windows.md)　·　[Mac 试用](./wechat-bubble-report/references/macos.md)　·　[MIT](./LICENSE)
+**[下载双平台 Skill](https://github.com/qianqu999/wechat-bubble-report/raw/main/wechat-bubble-report.zip)**　·　[看内置样例（共 16 页）](./gallery.jpg)　·　[Windows](./wechat-bubble-report/references/windows.md)　·　[Mac 试用](./wechat-bubble-report/references/macos.md)　·　[MIT](./LICENSE)
 
 [![2026 我和饼干的早起俱乐部。全年聊了 19,672 句。晨练第一天，饼干说“起床！晨跑去！”，我提议把运动换成“翻身”。一分钟后，饼干问“往哪边？”](./preview.jpg)](./preview.jpg?raw=true)
 
